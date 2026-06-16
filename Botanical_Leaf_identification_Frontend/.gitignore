@@ -1,0 +1,7 @@
+.env.local
+node_modules/
+.DS_Store
+*.log
+mysql_data/
+.sass-cache/
+*.scssc

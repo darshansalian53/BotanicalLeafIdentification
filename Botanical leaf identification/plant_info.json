@@ -1,0 +1,234 @@
+{
+  "plants": [
+    {
+      "name": "ginger",
+      "description": "Ginger is a flowering plant whose rhizome, ginger root or simply ginger, is widely used as a spice or a folk medicine.",
+      "medical_benefits": "It can help with digestion, reduce nausea, and help fight the flu and common cold."
+    },
+    {
+      "name": "banana",
+      "description": "A banana is an elongated, edible fruit – botanically a berry – produced by several kinds of large herbaceous flowering plants in the genus Musa.",
+      "medical_benefits": "Rich in potassium and fiber, bananas can help regulate blood pressure and improve digestive health."
+    },
+    {
+      "name": "tobacco",
+      "description": "Tobacco is a product prepared from the leaves of the tobacco plant by curing them. It is most commonly used as a drug.",
+      "medical_benefits": "Traditionally used in some cultures for its sedative effects, though smoking tobacco is harmful and linked to numerous health issues."
+    },
+    {
+      "name": "ornamental",
+      "description": "Ornamental plants are plants that are grown for decorative purposes in gardens and landscape design projects.",
+      "medical_benefits": "Primarily used for aesthetic enhancement, though some may have air-purifying qualities."
+    },
+    {
+      "name": "rose",
+      "description": "A rose is a woody perennial flowering plant of the genus Rosa, in the family Rosaceae, or the flower it bears.",
+      "medical_benefits": "Rose petals can be used in teas for their vitamin C content and to help reduce stress and anxiety."
+    },
+    {
+      "name": "soyabean",
+      "description": "The soybean or soya bean is a species of legume native to East Asia, widely grown for its edible bean which has numerous uses.",
+      "medical_benefits": "High in protein and beneficial isoflavones, soybeans can help lower cholesterol and reduce the risk of certain cancers."
+    },
+    {
+      "name": "papaya",
+      "description": "Papaya is a tropical fruit that is orange when ripe and is known for its sweet taste and vibrant color.",
+      "medical_benefits": "Contains papain, an enzyme that helps digestion, and is rich in antioxidants and vitamins."
+    },
+    {
+      "name": "garlic",
+      "description": "Garlic is a species in the onion genus, Allium. Its close relatives include the onion, shallot, leek, chive, and Chinese onion.",
+      "medical_benefits": "Known for its ability to boost the immune system, reduce blood pressure, and combat heart disease."
+    },
+    {
+      "name": "raspberry",
+      "description": "The raspberry is the edible fruit of a multitude of plant species in the genus Rubus of the rose family.",
+      "medical_benefits": "High in fiber and antioxidants, raspberries can help manage diabetes and reduce oxidative stress."
+    },
+    {
+      "name": "mango",
+      "description": "Mangoes are juicy stone fruit from numerous species of tropical trees belonging to the flowering plant genus Mangifera.",
+      "medical_benefits": "Rich in vitamins A and C, mangoes can help improve skin health and boost the immune system."
+    },
+    {
+      "name": "cotton",
+      "description": "Cotton is a soft, fluffy staple fiber that grows in a boll, or protective case, around the seeds of the cotton plants of the genus Gossypium.",
+      "medical_benefits": "Primarily used in textiles, though cottonseed oil is used in food products and has some health benefits."
+    },
+    {
+      "name": "corn",
+      "description": "Corn, also known as maize, is a large grain plant first domesticated by indigenous peoples in southern Mexico about 10,000 years ago.",
+      "medical_benefits": "Good source of fiber and vitamins, corn can aid in digestion and help prevent anemia."
+    },
+    {
+      "name": "pomgernate",
+      "description": "The pomegranate is a fruit-bearing deciduous shrub in the family Lythraceae that grows between 5 and 10 m tall.",
+      "medical_benefits": "High in antioxidants, pomegranates can help reduce inflammation and lower blood pressure."
+    },
+    {
+      "name": "strawberry",
+      "description": "The garden strawberry is a widely grown hybrid species of the genus Fragaria, collectively known as the strawberries.",
+      "medical_benefits": "Rich in antioxidants and vitamin C, strawberries can help improve heart health and blood sugar control."
+    },
+    {
+      "name": "blueberry",
+      "description": "Blueberries are perennial flowering plants with indigo-colored berries from the section Cyanococcus within the genus Vaccinium.",
+      "medical_benefits": "Known for their high levels of antioxidants, blueberries can improve brain health and reduce DNA damage."
+    },
+    {
+      "name": "brinjal",
+      "description": "Brinjal, also known as eggplant or aubergine, is a plant species in the nightshade family Solanaceae.",
+      "medical_benefits": "Contains nasunin, an antioxidant that can help protect brain cell membranes, and is also high in fiber."
+    },
+    {
+      "name": "potato",
+      "description": "The potato is a starchy tuber of the plant Solanum tuberosum and is a root vegetable native to the Americas.",
+      "medical_benefits": "High in potassium and vitamin C, potatoes can help maintain healthy blood pressure and boost immunity."
+    },
+    {
+      "name": "wheat",
+      "description": "Wheat is a grass widely cultivated for its seed, a cereal grain which is a worldwide staple food.",
+      "medical_benefits": "Provides essential nutrients and fiber, which can help in digestion and reduce the risk of heart disease."
+    },
+    {
+      "name": "olive",
+      "description": "The olive, known by the botanical name Olea europaea, meaning 'European olive', is a species of small tree in the family Oleaceae.",
+      "medical_benefits": "Olives are rich in healthy monounsaturated fats and antioxidants, which can improve heart health."
+    },
+    {
+      "name": "rice",
+      "description": "Rice is the seed of the grass species Oryza sativa (Asian rice) or Oryza glaberrima (African rice).",
+      "medical_benefits": "A good source of energy due to its high carbohydrate content, and can be part of a balanced diet."
+    },
+    {
+      "name": "lemon",
+      "description": "The lemon is a species of small evergreen tree in the flowering plant family Rutaceae, native to South Asia, primarily North eastern India.",
+      "medical_benefits": "High in vitamin C, lemons can boost the immune system, aid digestion, and promote hydration."
+    },
+    {
+      "name": "cabbage",
+      "description": "Cabbage is a leafy green, red, or white biennial plant grown as an annual vegetable crop for its dense-leaved heads.",
+      "medical_benefits": "Rich in vitamins K and C, cabbage can help improve digestion and reduce inflammation."
+    },
+    {
+      "name": "gauava",
+      "description": "Guava is a common tropical fruit cultivated in many tropical and subtropical regions.",
+      "medical_benefits": "High in dietary fiber and vitamin C, guava can help improve blood sugar control and boost immunity."
+    },
+    {
+      "name": "chilli",
+      "description": "Chili peppers are varieties of the berry-fruit of plants from the genus Capsicum, which are members of the nightshade family Solanaceae.",
+      "medical_benefits": "Contains capsaicin, which can help reduce pain and inflammation, and boost metabolism."
+    },
+    {
+      "name": "capsicum",
+      "description": "Capsicum is a genus of flowering plants in the nightshade family Solanaceae, native to the Americas, cultivated worldwide for their chili peppers or bell peppers.",
+      "medical_benefits": "Rich in vitamins A and C, capsicum can help improve eye health and boost the immune system."
+    },
+    {
+      "name": "sunflower",
+      "description": "The sunflower is a large annual forb of the genus Helianthus grown as a crop for its edible oil and edible fruits.",
+      "medical_benefits": "Sunflower seeds are a good source of healthy fats, protein, and vitamin E, which can support heart health."
+    },
+    {
+      "name": "cherry",
+      "description": "A cherry is the fruit of many plants of the genus Prunus, and is a fleshy drupe (stone fruit).",
+      "medical_benefits": "Contains antioxidants and anti-inflammatory compounds, cherries can help reduce muscle soreness and improve sleep."
+    },
+    {
+      "name": "cassava",
+      "description": "Cassava is a woody shrub native to South America of the spurge family, Euphorbiaceae.",
+      "medical_benefits": "A major source of carbohydrates, cassava can be a staple food but must be properly processed to remove toxins."
+    },
+    {
+      "name": "apple",
+      "description": "An apple is a sweet, edible fruit produced by an apple tree (Malus domestica).",
+      "medical_benefits": "Rich in fiber and vitamin C, apples can help improve heart health and aid in weight loss."
+    },
+    {
+      "name": "tea",
+      "description": "Tea is an aromatic beverage commonly prepared by pouring hot or boiling water over cured leaves of the Camellia sinensis.",
+      "medical_benefits": "Contains antioxidants, tea can improve brain function, fat loss, and lower the risk of cancer."
+    },
+    {
+      "name": "sugarcane",
+      "description": "Sugarcane is a tall perennial grass of the genus Saccharum, native to the warm temperate to tropical regions of South Asia and Melanesia.",
+      "medical_benefits": "Provides a quick source of energy, though it should be consumed in moderation due to its high sugar content."
+    },
+    {
+      "name": "groundnut",
+      "description": "Groundnut, also known as peanut, is a legume crop grown mainly for its edible seeds.",
+      "medical_benefits": "Rich in protein and healthy fats, groundnuts can help in weight management and reduce the risk of heart disease."
+    },
+    {
+      "name": "weed",
+      "description": "Weed generally refers to any plant that is considered undesirable in a particular situation, especially those that grow profusely where they are not wanted.",
+      "medical_benefits": "Some weeds have medicinal properties, though they are often overlooked or eradicated."
+    },
+    {
+      "name": "peach",
+      "description": "The peach is a deciduous tree native to the region of Northwest China between the Tarim Basin and the north slopes of the Kunlun Mountains.",
+      "medical_benefits": "High in vitamins A and C, peaches can help improve skin health and boost the immune system."
+    },
+    {
+      "name": "coffee",
+      "description": "Coffee is a brewed drink prepared from roasted coffee beans, the seeds of berries from certain Coffea species.",
+      "medical_benefits": "Can improve energy levels, mood, and various aspects of brain function due to its caffeine content."
+    },
+    {
+      "name": "cauliflower",
+      "description": "Cauliflower is one of several vegetables in the species Brassica oleracea in the genus Brassica, which is in the Brassicaceae family.",
+      "medical_benefits": "High in fiber and vitamins, cauliflower can aid in weight loss and improve digestion."
+    },
+    {
+      "name": "tomato",
+      "description": "The tomato is the edible, often red berry of the plant Solanum lycopersicum, commonly known as a tomato plant.",
+      "medical_benefits": "Rich in lycopene, tomatoes can help reduce the risk of heart disease and cancer."
+    },
+    {
+      "name": "onion",
+      "description": "The onion, also known as the bulb onion or common onion, is a vegetable that is the most widely cultivated species of the genus Allium.",
+      "medical_benefits": "Contains antioxidants and compounds that fight inflammation, reduce cholesterol, and may help lower blood sugar levels."
+    },
+    {
+      "name": "gram",
+      "description": "Gram, also known as chickpea, is a legume of the family Fabaceae, subfamily Faboideae.",
+      "medical_benefits": "High in protein and fiber, gram can help in weight management and improve digestion."
+    },
+    {
+      "name": "chiku",
+      "description": "Chiku, also known as sapodilla, is a long-lived, evergreen tree native to southern Mexico, Central America, and the Caribbean.",
+      "medical_benefits": "Rich in vitamins and minerals, chiku can help improve digestion and boost immunity."
+    },
+    {
+      "name": "jamun",
+      "description": "Jamun, also known as black plum or Java plum, is an evergreen tropical tree in the flowering plant family Myrtaceae.",
+      "medical_benefits": "Known for its anti-diabetic properties, jamun can help regulate blood sugar levels."
+    },
+    {
+      "name": "castor",
+      "description": "Castor is a species of perennial flowering plant in the spurge family, Euphorbiaceae, which contains a vast number of plants mostly native to the tropics.",
+      "medical_benefits": "Castor oil, derived from the seeds, is used for its laxative properties and to induce labor."
+    },
+    {
+      "name": "pea",
+      "description": "The pea is most commonly the small spherical seed or the seed-pod of the pod fruit Pisum sativum.",
+      "medical_benefits": "High in protein and fiber, peas can help in weight management and improve heart health."
+    },
+    {
+      "name": "cucumber",
+      "description": "Cucumber is a widely cultivated plant in the gourd family, Cucurbitaceae. It is a creeping vine that bears cucumiform fruits that are used as vegetables.",
+      "medical_benefits": "High in water content, cucumbers can help with hydration and are beneficial for skin health."
+    },
+    {
+      "name": "grape",
+      "description": "The grape is a fruit, botanically a berry, of the deciduous woody vines of the flowering plant genus Vitis.",
+      "medical_benefits": "Rich in antioxidants, grapes can help improve heart health and protect against certain types of cancer."
+    },
+    {
+      "name": "cardamom",
+      "description": "Cardamom is a spice made from the seeds of several plants in the genera Elettaria and Amomum in the family Zingiberaceae.",
+      "medical_benefits": "Known for its anti-inflammatory and antioxidant properties, cardamom can help improve digestion and oral health."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:80"
+    environment:
+      - DB_HOST=db
+      - DB_USER=botanical_user
+      - DB_PASSWORD=botanical_pass
+      - DB_NAME=botanical
+    depends_on:
+      - db
+    volumes:
+      - .:/var/www/html
+
+  db:
+    image: mysql:5.7
+    environment:
+      - MYSQL_ROOT_PASSWORD=root_password
+      - MYSQL_DATABASE=botanical
+      - MYSQL_USER=botanical_user
+      - MYSQL_PASSWORD=botanical_pass
+    volumes:
+      - ./Database/botanical.sql:/docker-entrypoint-initdb.d/botanical.sql
+      - mysql_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+
+volumes:
+  mysql_data:

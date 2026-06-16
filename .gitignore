@@ -1,0 +1,10 @@
+include/connection.php
+.sass-cache/
+*.css.map
+.DS_Store
+Thumbs.db
+node_modules/
+.vscode/
+.idea/
+.env
+*.bak
